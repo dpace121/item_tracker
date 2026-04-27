@@ -1,4 +1,5 @@
 📌 Features
+
 ✅ Create data (POST)
 ✅ Read data (GET)
 ✅ Update data (PUT)
@@ -8,6 +9,7 @@
 ✅ Database integration (optional)
 
 🛠️ Tech Stack
+
 Python 
 React.js
 FastAPI
